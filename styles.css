@@ -2,15 +2,15 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
-  --accent:   #5b6af0;
-  --accent2:  #8b5cf6;
-  --bg:       #f8f9fc;
-  --surface:  #ffffff;
-  --border:   #e2e6f0;
-  --text:     #1a1d2e;
+  --accent:   #4f6f52;
+  --accent2:  #7a9a76;
+  --bg:       #eef3ea;
+  --surface:  #fbfdf9;
+  --border:   #d3dfcc;
+  --text:     #1f2a1f;
   --muted:    #6b7280;
   --radius:   12px;
-  --shadow:   0 2px 16px rgba(91,106,240,.08);
+  --shadow:   0 2px 16px rgba(79,111,82,.10);
   --max-w:    860px;
 }
 
@@ -32,7 +32,7 @@ a:hover { text-decoration: underline; }
 
 /* ── Header / Hero ────────────────────────────────────────── */
 header {
-  background: #E8D9C1;
+  background: #cddbc5;
   color: #000;
   padding: 4rem 1.5rem 3rem;
   text-align: center;
@@ -131,7 +131,7 @@ section { margin-bottom: 3.5rem; }
   box-shadow: var(--shadow);
   transition: transform .18s, box-shadow .18s;
 }
-.card:hover { transform: translateY(-3px); box-shadow: 0 6px 28px rgba(91,106,240,.13); }
+.card:hover { transform: translateY(-3px); box-shadow: 0 6px 28px rgba(79,111,82,.13); }
 
 .card h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: .55rem; }
 .card h3 a { color: var(--text); }
@@ -151,7 +151,7 @@ section { margin-bottom: 3.5rem; }
 
 .tag-list { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .6rem; }
 .tag {
-  background: #eef0ff;
+  background: #e1ebdc;
   color: var(--accent);
   border-radius: 999px;
   padding: .15rem .7rem;
@@ -216,8 +216,8 @@ section { margin-bottom: 3.5rem; }
   border-radius: var(--radius) var(--radius) 0 0;
   transition: color .18s, border-color .18s, background .18s;
 }
-.tab-btn:hover { color: var(--accent); background: rgba(91,106,240,.05); }
-.tab-btn.active { color: var(--accent); border-bottom-color: var(--accent); background: rgba(91,106,240,.06); }
+.tab-btn:hover { color: var(--accent); background: rgba(79,111,82,.06); }
+.tab-btn.active { color: var(--accent); border-bottom-color: var(--accent); background: rgba(79,111,82,.08); }
 
 /* ── Resume embed ─────────────────────────────────────────── */
 .resume-embed-wrap {
