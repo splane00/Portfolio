@@ -7,6 +7,16 @@ Bioinformatics graduate student with a strong interest in oncology, women’s he
   
 ## Featured Projects
 
+### [Deep Learning Prediction of DDR from H&E and Reverse-Phase Protein Arrays in Pan-Gynecologic Cancers]((https://github.com/splane00/ddr-kinase-predict)
+Deep learning computational pathology pipeline, uses frozen pathology foundation models (UNI2-h, Virchow2) and attention-based multiple instance learning on 1,673 TCGA whole-slide images matched to reverse-phase protein array data. The model predicted DDR protein abundance above a cancer-type baseline (Spearman ρ = 0.43 vs 0.31), held up on held-out sites and a permutation null, and attended mostly to tumor-dense regions with enlarged nuclei. That points toward a low-cost, slide-based functional DDR biomarker.
+<p align="center">
+  <img src="ogm_ideogram.png" width="400">
+</p>
+
+**Skills:** Python (incl. Matplotlib, NumPy, Pandas, tkinker), genomic data, oncology data, data visualization    
+**Repo:** IdeOGM  
+
+
 ### [IdeOGM: An open-source Python tool for targeted circular ideogram visualization of structural variants in soft tissue and bone tumors](https://github.com/splane00/ideOGM)  
 IdeOGM is an open-source Python visualization suite designed for the rapid and customizable generation of high-resolution circular ideograms directly from Bionano Optical Genome Mapping (OGM) SMAP tabular data exports.  
 <p align="center">
