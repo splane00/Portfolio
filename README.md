@@ -13,8 +13,8 @@ Deep learning computational pathology pipeline, uses frozen pathology foundation
   <img src="ogm_ideogram.png" width="400">
 </p>
 
-**Skills:** Python (incl. Matplotlib, NumPy, Pandas, tkinker), genomic data, oncology data, data visualization    
-**Repo:** IdeOGM  
+**Skills:** AI/ML, Computer Vision, computational pathology, clinical data, oncology data, histopathology, proteomic data, interpretability    
+**Repo:** ddr-kinase-predict  
 
 
 ### [IdeOGM: An open-source Python tool for targeted circular ideogram visualization of structural variants in soft tissue and bone tumors](https://github.com/splane00/ideOGM)  
