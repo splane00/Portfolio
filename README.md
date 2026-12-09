@@ -10,7 +10,7 @@ Bioinformatics graduate student with a strong interest in oncology, women’s he
 ### [Deep Learning Prediction of DDR from H&E and Reverse-Phase Protein Arrays in Pan-Gynecologic Cancers](https://github.com/splane00/ddr-kinase-predict)
 Deep learning computational pathology pipeline, uses frozen pathology foundation models (UNI2-h, Virchow2) and attention-based multiple instance learning on 1,673 TCGA whole-slide images matched to reverse-phase protein array data. The model predicted DDR protein abundance above a cancer-type baseline (Spearman ρ = 0.43 vs 0.31), held up on held-out sites and a permutation null, and attended mostly to tumor-dense regions with enlarged nuclei. That points toward a low-cost, slide-based functional DDR biomarker.
 <p align="center">
-  <img src="ddr-workflow-v1.png" width="700">
+  <img src="ddr_workflow-v1.png" width="700">
 </p>
 
 **Skills:** AI/ML, Computer Vision, computational pathology, clinical data, oncology data, histopathology, proteomic data, interpretability    
